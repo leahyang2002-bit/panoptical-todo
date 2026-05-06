@@ -1,0 +1,26 @@
+# Local task data
+data.json
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local shortcuts/logs
+*.lnk
+*.log
